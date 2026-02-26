@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Eager Eyes</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="interval-display">
+        <span id="interval-number">20</span>
+        <span id="interval-unit">min</span>
+      </div>
+      <div id="controls">
+        <button id="btn-minus" aria-label="Decrease interval"></button>
+        <button id="btn-toggle" aria-label="Pause/Resume timer"></button>
+        <button id="btn-plus" aria-label="Increase interval"></button>
+      </div>
+      <div id="status">RUNNING</div>
+      <div id="countdown"></div>
+    </div>
+    <script type="module" src="/src/renderer.js"></script>
+  </body>
+</html>

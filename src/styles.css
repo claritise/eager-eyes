@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#app {
+  width: 300px;
+  height: 200px;
+  background: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+#interval-display {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+#interval-number {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+#interval-unit {
+  font-size: 20px;
+  font-weight: 400;
+  opacity: 0.6;
+}
+
+#controls {
+  display: flex;
+  gap: 12px;
+}
+
+#controls button {
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.1s, color 0.1s;
+}
+
+#controls button:hover {
+  background: #fff;
+  color: #000;
+}
+
+#controls button svg {
+  width: 20px;
+  height: 20px;
+}
+
+#status {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  opacity: 0.5;
+}
+
+#countdown {
+  font-size: 13px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.35;
+}
